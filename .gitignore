@@ -1,0 +1,19 @@
+# Bytecode and caches
+__pycache__/
+*.pyc
+
+# Environment and editor
+.env
+.vscode/
+.idea/
+
+# Airflow runtime data and logs
+data/
+logs/
+mongo-data/
+mysql-data/
+postgres-db/
+
+# OS metadata
+.DS_Store
+Thumbs.db
